@@ -1,6 +1,6 @@
 // The Firebase SDK handles redirect state, temporary session storage and token renewal.
 export function googleAuthConfig(config,hostname){
- return hostname==='meleh.vercel.app'?{...config,authDomain:hostname}:config;
+ return ['meleh.vercel.app','adria-maja-apartmani.eu'].includes(hostname)?{...config,authDomain:hostname}:config;
 }
 export function createGoogleLogin(sdk,config){
  const existing=sdk.getApps().find(app=>app.name==='meleh-admin');

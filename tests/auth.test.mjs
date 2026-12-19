@@ -16,6 +16,8 @@ test('popup failures give actionable messages without exposing provider internal
 test('redirect helper uses the proxied production origin only and preserves other config',()=>{
  const config={projectId:'meleh',authDomain:'meleh.firebaseapp.com',apiKey:'public'};
  assert.deepEqual(googleAuthConfig(config,'meleh.vercel.app'),{...config,authDomain:'meleh.vercel.app'});
+ assert.deepEqual(googleAuthConfig(config,'adria-maja-apartmani.eu'),{...config,authDomain:'adria-maja-apartmani.eu'});
+ assert.equal(googleAuthConfig(config,'adria-maja-apartmani.eu.untrusted.example'),config);
  assert.equal(googleAuthConfig(config,'localhost'),config);
  assert.equal(googleAuthConfig(config,'untrusted.example'),config);
 });
