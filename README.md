@@ -2,9 +2,9 @@
 
 Višejezična web-stranica za predstavljanje i upravljanje smještajem **Meleh Apartmani** u Luci Dubravi na poluotoku Pelješcu. Projekt povezuje pregled šest apartmana, izračun cijene boravka, dostupnost i upite gostiju s administracijom sadržaja, rezervacija i SEO postavki.
 
-[Radna web-stranica](https://meleh.vercel.app) · [Administracija](https://meleh.vercel.app/admin) · [Tehnička konfiguracija](SETUP.md)
+[Web-stranica](https://adria-maja-apartmani.eu) · [Administracija](https://adria-maja-apartmani.eu/admin) · [Tehnička konfiguracija](SETUP.md)
 
-> Domena `meleh.vercel.app` trenutačna je radna adresa. Prije konačnog lansiranja potrebno je povezati stvarnu produkcijsku domenu te uskladiti SEO, Google prijavu i verifikaciju vlasništva.
+> Produkcijska domena je `adria-maja-apartmani.eu`. Stara adresa `meleh.vercel.app` trajno se preusmjerava na produkcijsku domenu. Verifikacija vlasništva i predaja sitemapa obavljaju se za produkcijsku domenu.
 
 ## Funkcionalnosti
 
@@ -67,7 +67,7 @@ Javni sadržaj može se pregledavati lokalno; Google prijava, spremanje u bazu, 
 | `npm run build` | Validacija sadržaja i priprema datoteka za objavu |
 | `npm test` | Automatizirani testovi |
 | `npm run test:runtime` | Testovi uz dodatnu provjeru kompatibilnosti modula |
-| `npm run smoke -- https://meleh.vercel.app` | Osnovna HTTP provjera objavljene aplikacije |
+| `npm run smoke -- https://adria-maja-apartmani.eu` | Osnovna HTTP provjera objavljene aplikacije |
 
 Smoke provjera ne stvara rezervacije ni korisničke račune i ne šalje e-poruke.
 

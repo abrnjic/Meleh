@@ -8,7 +8,7 @@ Ovaj dokument opisuje lokalno pokretanje, povezivanje servisa i provjeru objave 
 | --- | --- |
 | GitHub | `abrnjic/Meleh`, grana `main` |
 | Vercel | Projekt `meleh`, tim `proservers-projects` |
-| Radna domena | `https://meleh.vercel.app` |
+| Produkcijska domena | `https://adria-maja-apartmani.eu` |
 | Runtime | Node.js 24 |
 | Firebase | Projekt `meleh-ce687` |
 | Firestore | Baza `(default)`, regija `europe-west3` — Frankfurt |
@@ -18,7 +18,7 @@ Ovaj dokument opisuje lokalno pokretanje, povezivanje servisa i provjeru objave 
 
 Postojeću bazu i federaciju nije potrebno ponovno stvarati. Storage za nove prijenose fotografija i Resend za e-poštu zasebne su integracije; njihovu aktivnost treba provjeriti prije korištenja. Fotografije uključene u repozitorij poslužuju se bez Storagea.
 
-**Vercelova domena trenutačna je radna adresa, a ne konačna domena objekta.** Postupak prelaska na stvarnu domenu nalazi se u odjeljku 8.
+**Produkcijska domena je `adria-maja-apartmani.eu`.** `meleh.vercel.app` služi kao stara adresa i trajno se preusmjerava na produkcijsku domenu. SEO postavke i verifikacija vlasništva opisane su u odjeljku 8.
 
 ## 2. Lokalno pokretanje
 
@@ -207,7 +207,7 @@ Verzije serverskih ovisnosti zaključane su u `package-lock.json`. Pri nadogradn
 ## 10. Provjera nakon promjena
 
 ```sh
-npm run smoke -- https://meleh.vercel.app
+npm run smoke -- https://adria-maja-apartmani.eu
 ```
 
 Nakon prelaska na konačnu domenu koristiti njezinu adresu. Smoke provjera je osnovna HTTP provjera i ne šalje e-poštu niti stvara korisnike ili rezervacije.

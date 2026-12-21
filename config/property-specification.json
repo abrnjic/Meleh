@@ -381,7 +381,7 @@
       "guests": "2 + 1",
       "rooms": 1,
       "area": 30,
-      "minNights": 1,
+      "minNights": 7,
       "petFee": 10,
       "description": {
         "hr": "Apartman A-12 ima 30 m² i jednu spavaću sobu. Na raspolaganju su 2 osnovna ležaja i 1 dodatni ležaj. Apartman ima terasu i balkon, pogled na more i vrt, klimatizaciju, opremljenu kuhinju, vlastitu kupaonicu i TV/SAT. Wi-Fi i privatni parking su besplatni.",
@@ -413,52 +413,53 @@
         {
           "to": "2026-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-06-01"
         },
         {
           "to": "2026-09-01",
           "nightly": 80,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-07-01"
         },
         {
           "to": "2026-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-09-01"
         },
         {
           "to": "2027-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-06-01"
         },
         {
           "to": "2027-09-01",
           "nightly": 80,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-07-01"
         },
         {
           "to": "2027-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-09-01"
         }
       ]
     },
     "a-4": {
       "name": "A-4",
-      "guests": "4",
+      "guests": "2 + 2",
       "rooms": 2,
       "area": 60,
-      "minNights": 1,
+      "minNights": 7,
       "petFee": 10,
       "description": {
-        "hr": "Apartman A-4 ima 60 m² i dvije spavaće sobe. Na raspolaganju su 4 osnovna ležaja. Apartman ima terasu i balkon, pogled na more i vrt, klimatizaciju, opremljenu kuhinju, vlastitu kupaonicu i TV/SAT. Wi-Fi i privatni parking su besplatni.",
-        "en": "Apartment A-4 offers 60 m², 2 bedrooms and 4 standard beds. Enjoy a terrace and balcony, sea and garden views, air conditioning, an equipped kitchen, a private bathroom and TV/SAT. Wi-Fi and private parking are free.",
-        "de": "Apartment A-4 bietet 60 m², 2 Schlafzimmer und 4 reguläre Schlafplätze. Zur Ausstattung gehören Terrasse und Balkon, Meer- und Gartenblick, Klimaanlage, eine ausgestattete Küche, ein eigenes Bad und TV/SAT. WLAN und Privatparkplätze sind kostenlos."
+        "hr": "Apartman A-4 ima 60 m² i dvije spavaće sobe. Na raspolaganju su 2 osnovna ležaja i 2 dodatna ležaja. Apartman ima terasu i balkon, pogled na more i vrt, klimatizaciju, opremljenu kuhinju, vlastitu kupaonicu i TV/SAT. Wi-Fi i privatni parking su besplatni.",
+        "en": "Apartment A-4 offers 60 m², 2 bedrooms and 2 standard beds plus 2 extra beds. Enjoy a terrace and balcony, sea and garden views, air conditioning, an equipped kitchen, a private bathroom and TV/SAT. Wi-Fi and private parking are free.",
+        "de": "Apartment A-4 bietet 60 m², 2 Schlafzimmer und 2 reguläre Schlafplätze sowie 2 Zusatzbetten. Zur Ausstattung gehören Terrasse und Balkon, Meer- und Gartenblick, Klimaanlage, eine ausgestattete Küche, ein eigenes Bad und TV/SAT. WLAN und Privatparkplätze sind kostenlos.",
+        "cs": "Apartmán A-4 má 60 m², dvě ložnice a 2 základní lůžka a 2 přistýlky. Nabízí terasu a balkon, výhled na moře i do zahrady, klimatizaci, vybavenou kuchyň, vlastní koupelnu a TV/SAT. Wi-Fi a soukromé parkování jsou zdarma."
       },
       "amenities": {
         "terrace": true,
@@ -485,52 +486,53 @@
         {
           "to": "2026-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-06-01"
         },
         {
           "to": "2026-09-01",
           "nightly": 110,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-07-01"
         },
         {
           "to": "2026-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-09-01"
         },
         {
           "to": "2027-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-06-01"
         },
         {
           "to": "2027-09-01",
           "nightly": 110,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-07-01"
         },
         {
           "to": "2027-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-09-01"
         }
       ]
     },
     "a-9": {
       "name": "A-9",
-      "guests": "4",
+      "guests": "2 + 2",
       "rooms": 2,
       "area": 60,
-      "minNights": 1,
+      "minNights": 7,
       "petFee": 10,
       "description": {
-        "hr": "Apartman A-9 ima 60 m² i dvije spavaće sobe. Na raspolaganju su 4 osnovna ležaja. Apartman ima terasu i balkon, pogled na more i vrt, klimatizaciju, opremljenu kuhinju, vlastitu kupaonicu i TV/SAT. Wi-Fi i privatni parking su besplatni.",
-        "en": "Apartment A-9 offers 60 m², 2 bedrooms and 4 standard beds. Enjoy a terrace and balcony, sea and garden views, air conditioning, an equipped kitchen, a private bathroom and TV/SAT. Wi-Fi and private parking are free.",
-        "de": "Apartment A-9 bietet 60 m², 2 Schlafzimmer und 4 reguläre Schlafplätze. Zur Ausstattung gehören Terrasse und Balkon, Meer- und Gartenblick, Klimaanlage, eine ausgestattete Küche, ein eigenes Bad und TV/SAT. WLAN und Privatparkplätze sind kostenlos."
+        "hr": "Apartman A-9 ima 60 m² i dvije spavaće sobe. Na raspolaganju su 2 osnovna ležaja i 2 dodatna ležaja. Apartman ima terasu i balkon, pogled na more i vrt, klimatizaciju, opremljenu kuhinju, vlastitu kupaonicu i TV/SAT. Wi-Fi i privatni parking su besplatni.",
+        "en": "Apartment A-9 offers 60 m², 2 bedrooms and 2 standard beds plus 2 extra beds. Enjoy a terrace and balcony, sea and garden views, air conditioning, an equipped kitchen, a private bathroom and TV/SAT. Wi-Fi and private parking are free.",
+        "de": "Apartment A-9 bietet 60 m², 2 Schlafzimmer und 2 reguläre Schlafplätze sowie 2 Zusatzbetten. Zur Ausstattung gehören Terrasse und Balkon, Meer- und Gartenblick, Klimaanlage, eine ausgestattete Küche, ein eigenes Bad und TV/SAT. WLAN und Privatparkplätze sind kostenlos.",
+        "cs": "Apartmán A-9 má 60 m², dvě ložnice a 2 základní lůžka a 2 přistýlky. Nabízí terasu a balkon, výhled na moře i do zahrady, klimatizaci, vybavenou kuchyň, vlastní koupelnu a TV/SAT. Wi-Fi a soukromé parkování jsou zdarma."
       },
       "amenities": {
         "terrace": true,
@@ -557,52 +559,53 @@
         {
           "to": "2026-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-06-01"
         },
         {
           "to": "2026-09-01",
           "nightly": 110,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-07-01"
         },
         {
           "to": "2026-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-09-01"
         },
         {
           "to": "2027-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-06-01"
         },
         {
           "to": "2027-09-01",
           "nightly": 110,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-07-01"
         },
         {
           "to": "2027-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-09-01"
         }
       ]
     },
     "a-13": {
       "name": "A-13",
-      "guests": "4",
+      "guests": "2 + 2",
       "rooms": 2,
       "area": 60,
-      "minNights": 1,
+      "minNights": 7,
       "petFee": 10,
       "description": {
-        "hr": "Apartman A-13 ima 60 m² i dvije spavaće sobe. Na raspolaganju su 4 osnovna ležaja. Apartman ima terasu i balkon, pogled na more i vrt, klimatizaciju, opremljenu kuhinju, vlastitu kupaonicu i TV/SAT. Wi-Fi i privatni parking su besplatni.",
-        "en": "Apartment A-13 offers 60 m², 2 bedrooms and 4 standard beds. Enjoy a terrace and balcony, sea and garden views, air conditioning, an equipped kitchen, a private bathroom and TV/SAT. Wi-Fi and private parking are free.",
-        "de": "Apartment A-13 bietet 60 m², 2 Schlafzimmer und 4 reguläre Schlafplätze. Zur Ausstattung gehören Terrasse und Balkon, Meer- und Gartenblick, Klimaanlage, eine ausgestattete Küche, ein eigenes Bad und TV/SAT. WLAN und Privatparkplätze sind kostenlos."
+        "hr": "Apartman A-13 ima 60 m² i dvije spavaće sobe. Na raspolaganju su 2 osnovna ležaja i 2 dodatna ležaja. Apartman ima terasu i balkon, pogled na more i vrt, klimatizaciju, opremljenu kuhinju, vlastitu kupaonicu i TV/SAT. Wi-Fi i privatni parking su besplatni.",
+        "en": "Apartment A-13 offers 60 m², 2 bedrooms and 2 standard beds plus 2 extra beds. Enjoy a terrace and balcony, sea and garden views, air conditioning, an equipped kitchen, a private bathroom and TV/SAT. Wi-Fi and private parking are free.",
+        "de": "Apartment A-13 bietet 60 m², 2 Schlafzimmer und 2 reguläre Schlafplätze sowie 2 Zusatzbetten. Zur Ausstattung gehören Terrasse und Balkon, Meer- und Gartenblick, Klimaanlage, eine ausgestattete Küche, ein eigenes Bad und TV/SAT. WLAN und Privatparkplätze sind kostenlos.",
+        "cs": "Apartmán A-13 má 60 m², dvě ložnice a 2 základní lůžka a 2 přistýlky. Nabízí terasu a balkon, výhled na moře i do zahrady, klimatizaci, vybavenou kuchyň, vlastní koupelnu a TV/SAT. Wi-Fi a soukromé parkování jsou zdarma."
       },
       "amenities": {
         "terrace": true,
@@ -629,37 +632,37 @@
         {
           "to": "2026-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-06-01"
         },
         {
           "to": "2026-09-01",
           "nightly": 110,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-07-01"
         },
         {
           "to": "2026-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2026-09-01"
         },
         {
           "to": "2027-07-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-06-01"
         },
         {
           "to": "2027-09-01",
           "nightly": 110,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-07-01"
         },
         {
           "to": "2027-10-01",
           "nightly": 70,
-          "minNights": 1,
+          "minNights": 7,
           "from": "2027-09-01"
         }
       ]

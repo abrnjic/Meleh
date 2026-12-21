@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Allow: /api/photo
-Sitemap: https://meleh.vercel.app/sitemap.xml
+Sitemap: https://adria-maja-apartmani.eu/sitemap.xml

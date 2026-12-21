@@ -1,5 +1,6 @@
 import {applyPhotoLibrary,photoLibraryRevision,removeIllustrativePhotos} from '../dist/photo-library.js';
 import {clone,validateContent} from '../dist/model.js';
+import {migrateProductionSettings} from './production-settings.js';
 
 export const destinationRevision='peljesac-2026-10';
 export {photoLibraryRevision,removeIllustrativePhotos};
@@ -74,8 +75,8 @@ export function correctedCatalogue(previous,defaults){
 export async function readSiteData(db,defaults){
  const ref=db.collection('site').doc('public'),snapshot=await ref.get();
  if(!snapshot.exists)return {revision:0,data:clone(defaults)};
- if(snapshot.data().destinationRevision===destinationRevision&&snapshot.data().catalogueRevision===catalogueRevision&&snapshot.data().photoLibraryRevision===photoLibraryRevision&&snapshot.data().apartmentNamesRevision===apartmentNamesRevision&&snapshot.data().amenitiesRevision===amenitiesRevision&&snapshot.data().specificationRevision===specificationRevision&&snapshot.data().viewsRevision===viewsRevision&&snapshot.data().productionPhotoRevision===productionPhotoRevision&&snapshot.data().languageRevision===languageRevision&&snapshot.data().houseRulesRevision===houseRulesRevision&&snapshot.data().brandRevision===brandRevision)return snapshot.data();
- return db.runTransaction(async tx=>{
+ if(snapshot.data().destinationRevision===destinationRevision&&snapshot.data().catalogueRevision===catalogueRevision&&snapshot.data().photoLibraryRevision===photoLibraryRevision&&snapshot.data().apartmentNamesRevision===apartmentNamesRevision&&snapshot.data().amenitiesRevision===amenitiesRevision&&snapshot.data().specificationRevision===specificationRevision&&snapshot.data().viewsRevision===viewsRevision&&snapshot.data().productionPhotoRevision===productionPhotoRevision&&snapshot.data().languageRevision===languageRevision&&snapshot.data().houseRulesRevision===houseRulesRevision&&snapshot.data().brandRevision===brandRevision)return migrateProductionSettings(db,snapshot.data());
+ const result=await db.runTransaction(async tx=>{
   const current=await tx.get(ref);
   if(!current.exists)return {revision:0,data:clone(defaults)};
   const previous=current.data();
@@ -102,4 +103,5 @@ export async function readSiteData(db,defaults){
   const next={...previous,data,brandRevision,houseRulesRevision,photoLibraryRevision,apartmentNamesRevision,amenitiesRevision,specificationRevision,viewsRevision,productionPhotoRevision,languageRevision,revision:(previous.revision||0)+1,destinationRevision,catalogueRevision,updatedAt:new Date().toISOString()};
   tx.set(ref,next);return next;
  });
+ return migrateProductionSettings(db,result);
 }

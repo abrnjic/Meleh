@@ -7,7 +7,7 @@ import {readSiteData,destinationRevision,catalogueRevision} from '../server/dest
 import {memoryDb} from './memory-db.mjs';
 test('six confirmed units exactly match host beds, bedrooms and floor areas',()=>{
  const units=validateContent(defaults).apartments;
- assert.deepEqual(units.map(a=>[a.slug,a.name,a.guests,a.rooms,a.area]),[['a-3','A-3','2 + 1',1,30],['a-4','A-4','4',2,60],['a-9','A-9','4',2,60],['a-13','A-13','4',2,60],['a-8','A-8','2 + 1',1,30],['a-12','A-12','2 + 1',1,30]]);
+ assert.deepEqual(units.map(a=>[a.slug,a.name,a.guests,a.rooms,a.area]),[['a-3','A-3','2 + 1',1,30],['a-4','A-4','2 + 2',2,60],['a-9','A-9','2 + 2',2,60],['a-13','A-13','2 + 2',2,60],['a-8','A-8','2 + 1',1,30],['a-12','A-12','2 + 1',1,30]]);
  for(const a of units){assert.equal(a.detailsConfirmed,true);assert.equal(a.baths,null);assert.equal(a.floor,null);assert.equal(a.price,null);assert.equal(a.amenities.parking,true);assert.equal(a.amenities.wifi,true);assert.equal(a.amenities.kitchen,true);assert.equal(a.amenities.terraceOrBalcony,true);assert.ok(defaults.photos.some(p=>p.key===a.image&&p.category===a.slug));}
 });
 test('legacy catalogue migration privately backs up units without reassigning stays or inquiry history',async()=>{

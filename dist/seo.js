@@ -1,5 +1,8 @@
 import {publicSite,publishedApartments} from './publication.js';
 // Shared SEO model: server HTML and client navigation use the same canonical data.
+export const PRIMARY_SITE_URL='https://adria-maja-apartmani.eu';
+export const LEGACY_SITE_URL='https://meleh.vercel.app';
+export const seoOrigin=value=>!value||value===LEGACY_SITE_URL||value===LEGACY_SITE_URL+'/'?PRIMARY_SITE_URL:value;
 export const SEO_LANGUAGES=['hr','en','de','cs'];
 export const SEO_ROUTES={
  '/':['Apartmani uz more na Pelješcu','Seafront apartments on Pelješac','Apartments am Meer auf Pelješac','Apartmány u moře na Pelješci'],
@@ -19,27 +22,34 @@ export const SEO_ROUTES={
 export const seoText=(value,language='hr')=>typeof value==='string'?value:value?.[language]||value?.hr||'';
 export const seoPath=value=>{const raw=String(value||'/').split('?')[0].replace(/\/+$/,'')||'/',path=raw==='/plan-dana'?'/vodic':raw;return /^\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)*)?$/.test(path)?path:'/404'};
 export function seoPages(site){return [...Object.keys(SEO_ROUTES),...publishedApartments(site).map(a=>'/apartmani/'+a.slug)]}
-export function localizedUrl(path,language='hr',origin='https://meleh.vercel.app'){const u=new URL(seoPath(path),origin);if(language!=='hr'&&SEO_LANGUAGES.includes(language))u.searchParams.set('lang',language);return u.href}
+export function localizedUrl(path,language='hr',origin=PRIMARY_SITE_URL){const u=new URL(seoPath(path),seoOrigin(origin));if(language!=='hr'&&SEO_LANGUAGES.includes(language))u.searchParams.set('lang',language);return u.href}
 const clean=(value,max)=>{if(value==null||value==='')return '';if(typeof value!=='string'||value.length>max||/[<>\u0000-\u001f]/.test(value))throw Object.assign(new Error('Provjerite SEO tekst i dopuštenu duljinu.'),{status:400});return value.trim()};
 const localized=(value,max)=>Object.fromEntries(SEO_LANGUAGES.map(l=>[l,clean(value?.[l],max)]));
 // Preserve saved SEO settings while updating the renamed primary property's display name.
 const brandText=(value,site)=>site.name==='Adria Maja Apartmani'&&typeof value==='string'?value.replace(/Meleh (?:Apartmani|Apartments)/g,site.name):value;
 export function validateSeo(input,site){
  if(input!=null&&(typeof input!=='object'||Array.isArray(input)))throw Object.assign(new Error('Neispravne SEO postavke.'),{status:400});
- const source=input||{};const s={...source,titleSuffix:brandText(source.titleSuffix,site),description:Object.fromEntries(SEO_LANGUAGES.map(l=>[l,brandText(source.description?.[l],site)])),pages:Object.fromEntries(Object.entries(source.pages||{}).map(([path,p])=>[path,p&&typeof p==='object'&&!Array.isArray(p)?{...p,title:Object.fromEntries(SEO_LANGUAGES.map(l=>[l,brandText(p.title?.[l],site)])),description:Object.fromEntries(SEO_LANGUAGES.map(l=>[l,brandText(p.description?.[l],site)]))}:p]))};let origin;try{const u=new URL(s.siteUrl||'https://meleh.vercel.app');if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||u.pathname!=='/'||u.hostname==='localhost'||!u.hostname.includes('.'))throw Error();origin=u.origin}catch{throw Object.assign(new Error('SEO adresa mora biti HTTPS domena bez putanje, npr. https://meleh.vercel.app.'),{status:400})}
+ const source=input||{};const s={...source,titleSuffix:brandText(source.titleSuffix,site),description:Object.fromEntries(SEO_LANGUAGES.map(l=>[l,brandText(source.description?.[l],site)])),pages:Object.fromEntries(Object.entries(source.pages||{}).map(([path,p])=>[path,p&&typeof p==='object'&&!Array.isArray(p)?{...p,title:Object.fromEntries(SEO_LANGUAGES.map(l=>[l,brandText(p.title?.[l],site)])),description:Object.fromEntries(SEO_LANGUAGES.map(l=>[l,brandText(p.description?.[l],site)]))}:p]))};let origin;try{const u=new URL(s.siteUrl||PRIMARY_SITE_URL);if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||u.pathname!=='/'||u.hostname==='localhost'||!u.hostname.includes('.'))throw Error();origin=seoOrigin(u.origin)}catch{throw Object.assign(new Error('SEO adresa mora biti HTTPS domena bez putanje, npr. https://adria-maja-apartmani.eu.'),{status:400})}
  const image=value=>{if(!value)return '';if(typeof value!=='string'||!site.photos.some(p=>p.key===value))throw Object.assign(new Error('Odaberite postojeću SEO fotografiju.'),{status:400});return value};
  const token=value=>{const v=clean(value,300);if(v&&!/^[a-zA-Z0-9_-]+$/.test(v))throw Object.assign(new Error('Unesite samo verifikacijski kod, bez HTML oznake.'),{status:400});return v};
  const pages={};for(const path of seoPages(site)){const p=s.pages?.[path];if(!p)continue;if(typeof p!=='object'||Array.isArray(p))throw Object.assign(new Error('Neispravne SEO postavke stranice.'),{status:400});pages[path]={title:localized(p.title,120),description:localized(p.description,320),image:image(p.image),noindex:p.noindex===true}}
  return {siteUrl:origin,titleSuffix:clean(s.titleSuffix||site.name,100),description:localized(s.description,320),image:image(s.image),googleVerification:token(s.googleVerification),bingVerification:token(s.bingVerification),pages};
 }
+// Keep saved copy intact; snippets end at a sentence or word boundary.
+export function descriptionSummary(value){
+ const text=String(value||'').replace(/\s+/g,' ').trim();if(text.length<=160)return text;
+ const prefix=text.slice(0,160),sentences=[...prefix.matchAll(/[.!?](?=\s|$)/g)];
+ const end=sentences.at(-1)?.index;if(end>=70)return prefix.slice(0,end+1);
+ const words=text.slice(0,159).replace(/\s+\S*$/,'').replace(/[,;:–—-]+$/,'').trim();return words+'…';
+}
 export function pageSeo(site,path,language='hr',{preview=false}={}){
  site=publicSite(site);path=seoPath(path);language=SEO_LANGUAGES.includes(language)?language:'hr';const l=SEO_LANGUAGES.indexOf(language),a=site.apartments?.find(a=>path==='/apartmani/'+a.slug),known=seoPages(site).includes(path),privatePage=['/admin','/gost'].includes(path),s=site.seo||{},p=s.pages?.[path]||{};
  const generic=[`Šest apartmana u Luci Dubravi na Pelješcu, uz more. Terasa i balkon, kuhinja, Wi-Fi i privatni parking. Pogledajte fotografije, cijene i pošaljite upit.`,`Six apartments by the sea in Luka Dubrava, Pelješac. Terrace and balcony, kitchen, Wi-Fi and private parking. View photos and prices and enquire about your stay.`,`Sechs Apartments am Meer in Luka Dubrava auf Pelješac. Terrasse und Balkon, Küche, WLAN und Privatparkplatz. Fotos, Preise und direkte Anfrage.`,`Šest apartmánů u moře v Luce Dubravě na Pelješci. Terasa a balkon, kuchyň, Wi-Fi a soukromé parkování. Fotografie, ceny a přímá poptávka.`][l];
- const name=a?[`Apartman ${a.name} — Pelješac`,`Apartment ${a.name} — Pelješac`,`Apartment ${a.name} — Pelješac`,`Apartmán ${a.name} — Pelješac`][l]:SEO_ROUTES[path]?.[l]|| (privatePage?(path==='/admin'?'Administracija':'Vodič za goste'):['Stranica nije pronađena','Page not found','Seite nicht gefunden','Stránka nenalezena'][l]);
+ const name=a?[`Apartman ${a.name} — Pelješac`,`Apartment ${a.name} — Pelješac`,`Ferienwohnung ${a.name} — Pelješac`,`Apartmán ${a.name} — Pelješac`][l]:SEO_ROUTES[path]?.[l]|| (privatePage?(path==='/admin'?'Administracija':'Vodič za goste'):['Stranica nije pronađena','Page not found','Seite nicht gefunden','Stránka nenalezena'][l]);
  const description=p.description?.[language]|| (a?seoText(a.description,language).slice(0,300):s.description?.[language])||(path==='/'?generic:name+'. '+generic);
  const photo=site.photos?.find(photo=>photo.key===(p.image||(a?.image)||s.image||site.heroImage))||site.photos?.[0];
- const origin=s.siteUrl||'https://meleh.vercel.app',canonical=localizedUrl(path,language,origin),title=(p.title?.[language]||name)+' | '+(s.titleSuffix||site.name||'Adria Maja Apartmani');
- return {path,language,title:brandText(title,site),description:brandText(description,site),canonical,image:photo?new URL(photo.url||'/assets/'+photo.file,origin).href:null,imageAlt:photo?(photo[['alt','altEn','altDe','altCs'][l]]||photo.alt):'',noindex:preview||privatePage||!known||p.noindex===true,known,privatePage,apartment:a,origin,alternates:known&&!privatePage?SEO_LANGUAGES.map(language=>({language,url:localizedUrl(path,language,origin)})):[]};
+ const origin=seoOrigin(s.siteUrl),canonical=localizedUrl(path,language,origin),title=(p.title?.[language]||name)+' | '+(s.titleSuffix||site.name||'Adria Maja Apartmani');
+ return {path,language,title:brandText(title,site),description:descriptionSummary(brandText(description,site)),canonical,image:photo?new URL(photo.url||'/assets/'+photo.file,origin).href:null,imageAlt:photo?(photo[['alt','altEn','altDe','altCs'][l]]||photo.alt):'',noindex:preview||privatePage||!known||p.noindex===true,known,privatePage,apartment:a,origin,alternates:known&&!privatePage?SEO_LANGUAGES.map(language=>({language,url:localizedUrl(path,language,origin)})):[]};
 }
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function structuredData(site,meta){site=publicSite(site);
