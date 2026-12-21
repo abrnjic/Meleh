@@ -1,0 +1,611 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://adria-maja-apartmani.eu/</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/o-nama</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/o-nama" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/o-nama?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/o-nama?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/o-nama?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/o-nama" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/o-nama?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/o-nama" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/o-nama?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/o-nama?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/o-nama?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/o-nama" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/o-nama?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/o-nama" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/o-nama?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/o-nama?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/o-nama?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/o-nama" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/o-nama?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/o-nama" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/o-nama?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/o-nama?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/o-nama?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/o-nama" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/galerija</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/galerija" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/galerija?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/galerija?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/galerija?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/galerija" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/galerija?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/galerija" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/galerija?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/galerija?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/galerija?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/galerija" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/galerija?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/galerija" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/galerija?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/galerija?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/galerija?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/galerija" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/galerija?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/galerija" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/galerija?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/galerija?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/galerija?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/galerija" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kontakt</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kontakt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kontakt?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kontakt?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kontakt?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kontakt" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kontakt?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kontakt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kontakt?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kontakt?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kontakt?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kontakt" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kontakt?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kontakt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kontakt?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kontakt?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kontakt?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kontakt" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kontakt?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kontakt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kontakt?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kontakt?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kontakt?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kontakt" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/vodic</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/vodic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/vodic?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/vodic?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/vodic?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/vodic" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/vodic?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/vodic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/vodic?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/vodic?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/vodic?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/vodic" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/vodic?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/vodic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/vodic?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/vodic?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/vodic?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/vodic" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/vodic?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/vodic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/vodic?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/vodic?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/vodic?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/vodic" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/faq</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/faq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/faq?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/faq?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/faq?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/faq" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/faq?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/faq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/faq?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/faq?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/faq?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/faq" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/faq?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/faq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/faq?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/faq?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/faq?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/faq" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/faq?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/faq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/faq?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/faq?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/faq?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/faq" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/dostupnost</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/dostupnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/dostupnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/dostupnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/dostupnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/dostupnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/dostupnost?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/dostupnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/dostupnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/dostupnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/dostupnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/dostupnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/dostupnost?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/dostupnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/dostupnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/dostupnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/dostupnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/dostupnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/dostupnost?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/dostupnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/dostupnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/dostupnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/dostupnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/dostupnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/usporedba</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/usporedba" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/usporedba?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/usporedba?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/usporedba?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/usporedba" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/usporedba?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/usporedba" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/usporedba?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/usporedba?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/usporedba?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/usporedba" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/usporedba?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/usporedba" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/usporedba?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/usporedba?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/usporedba?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/usporedba" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/usporedba?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/usporedba" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/usporedba?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/usporedba?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/usporedba?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/usporedba" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/pronadi-apartman</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/pronadi-apartman?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/pronadi-apartman?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/pronadi-apartman?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/pronadi-apartman?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/pronadi-apartman" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kako-do-nas</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kako-do-nas?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kako-do-nas?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/kako-do-nas?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/kako-do-nas?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/kako-do-nas" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/privatnost</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/privatnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/privatnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/privatnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/privatnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/privatnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/privatnost?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/privatnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/privatnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/privatnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/privatnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/privatnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/privatnost?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/privatnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/privatnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/privatnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/privatnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/privatnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/privatnost?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/privatnost" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/privatnost?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/privatnost?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/privatnost?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/privatnost" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/uvjeti</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/uvjeti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/uvjeti?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/uvjeti?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/uvjeti?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/uvjeti" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/uvjeti?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/uvjeti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/uvjeti?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/uvjeti?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/uvjeti?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/uvjeti" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/uvjeti?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/uvjeti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/uvjeti?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/uvjeti?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/uvjeti?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/uvjeti" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/uvjeti?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/uvjeti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/uvjeti?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/uvjeti?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/uvjeti?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/uvjeti" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-3</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-3?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-3?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-3?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-3?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-3" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-4</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-4?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-4?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-4?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-4?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-4" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-9</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-9?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-9?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-9?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-9?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-9" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-13</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-13?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-13?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-13?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-13?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-13" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-8</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-8?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-8?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-8?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-8?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-8" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-12</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-12?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-12?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+  </url>
+  <url>
+    <loc>https://adria-maja-apartmani.eu/apartmani/a-12?lang=cs</loc>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=de" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://adria-maja-apartmani.eu/apartmani/a-12?lang=cs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adria-maja-apartmani.eu/apartmani/a-12" />
+  </url>
+</urlset>
